@@ -1,0 +1,183 @@
+# PS2 · Z Gundam · A.E.U.G. vs. Titans
+
+**[下載 · Download Zeta Mesh 0.7.1](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.1)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+
+| 用途 · Choose a download | 檔案 · Release asset |
+| --- | --- |
+| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.29.2.zip` · Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.1 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.1 · Android 9+ ARM64 |
+| 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
+
+**翻譯套裝 · Translation set 2026.12.29.2**　HK v6-hk3 · TW v6-side7b · EN v6-side7b  
+**日版 PS2 · Japanese PS2**　SLPS-25305 v1.01
+
+使用 HK v6-hk3、TW v6-side7b 或 EN v6-side7b。這次更新修正 Mesh 顯示的香港版編號。仍有部分日文。遊戲、BIOS 和模擬器需自備。  
+Use HK v6-hk3, TW v6-side7b or EN v6-side7b. This update corrects the HK revision shown in Mesh. Some Japanese text remains. Supply your own game, BIOS and emulator.
+
+下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
+First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
+
+## 製作翻譯版 · Patch your disc
+
+1. 核對自己備份的**未修改日版 ISO**，預留至少 4 GB。每次更新或轉換語言都要由原檔重新製作。  
+   Check your own **clean Japanese SLPS-25305 v1.01** image against the [ISO hashes](#disc-checks). Leave at least 4 GB free per copy. Keep the original. Always repatch from it when updating or switching languages.
+2. **自己玩**　解壓縮翻譯套裝，在該資料夾開啟終端機。以下為香港版例子，請代入原檔路徑及新檔名。  
+   **Solo play**　Extract the translation ZIP. Open a terminal in that folder and run this HK example with your own source path and a new output filename. On Windows use `py -3` in place of `python3`.
+
+   ```sh
+   python3 apply.py "Original.iso" Zeta-zh-HK.bps "Zeta-zh-HK.iso"
+   ```
+
+   台灣版及英文版請按下表更換 BPS 檔及輸出檔名。完成核對後，用模擬器開啟新 ISO。  
+   For TW or English use the corresponding BPS below and change the output name. Boot the verified new ISO in your emulator.
+3. **跟朋友玩**　Mesh 已包括同一套補丁。選擇原碟及翻譯語言，開房或加入時會另存副本。也可以直接選擇下表核對無誤的譯本。  
+   **Playing with friends**　Mesh includes the same patches. Select the original and a patch language. Mesh makes a separate copy when you host or join. An imported ISO matching the table keeps its own game language.
+
+<img src="Patcher.png" width="640" alt="Zeta Mesh 0.7.1 desktop ISO and patch language controls" />
+
+*圖中的檔名和網絡地址只供示範。請選擇本機 ISO 或貼上完整路徑，並選擇自己的區域網絡。*  
+*The screenshots use an example filename and LAN address. Browse for your ISO or paste its full path, then select your own network.*
+
+## 四人對戰 · Desktop LAN 2v2
+
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.1**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
+
+解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
+Extract the whole desktop ZIP and keep the local control page open. On Apple silicon open `Zeta Mesh.app` (ad hoc signature), on Windows x64 run `ZetaMesh.exe` (unsigned), or on Linux start `./zetamesh` from the folder for your architecture.
+
+<img src="Mesh-Lobby.png" width="720" alt="Zeta Mesh 0.7.1 香港繁中四人對戰設定" />
+
+<details>
+<summary>台灣繁中 · 查看對戰設定</summary>
+
+<img src="Mesh-TW.png" width="720" alt="Zeta Mesh 0.7.1 台灣繁中介面" />
+
+</details>
+
+<details>
+<summary>English · View desktop setup</summary>
+
+<img src="Mesh-EN.png" width="720" alt="Zeta Mesh 0.7.1 desktop setup in English" />
+
+</details>
+
+### 建立私人房 · Invite your friends
+
+| 步驟 | 香港繁中 | English |
+| --- | --- | --- |
+| 1 | 選擇網絡、ISO 和「四人對戰」，填入 PCSX2 2.8.2 及自備 4 MiB BIOS 的完整路徑。請先關閉其他模擬器視窗。 | Close other emulator sessions. Choose your LAN address, ISO and **Desktop 2v2**. Pick a non-portable PCSX2 2.8.2 executable (the app on Mac) and your own 4 MiB BIOS, or paste their full paths. |
+| 2 | 房主建立私人房，只將完整的 `zgp://` 邀請私下傳給三位朋友。 | Host an **Invite only** room. Share the full `zgp://` invitation privately with your three friends. Private rooms stay off the LAN list. |
+| 3 | 其餘三人貼上邀請，測速加入。六條連線都要通過。 | Guests paste the invitation and join. All six links must pass. |
+| 4 | 投票選場，再選機體及適用武器，按「確認出擊」。選場及選機各限三分鐘。 | Preview the roster, vote for a stage, then choose a unit and any available weapon. Select **Lock in**. Each phase lasts up to three minutes. |
+| 5 | 等四人確認及遊戲自動啟動，進入戰場後才操作。1P、2P 對 3P、4P。 | Wait until all four confirm and PCSX2 starts automatically. Players 1 and 2 face 3 and 4. Wait for the battlefield before touching controls. |
+
+**百式 / 高渣古**　兩者都可選武器。想用高渣古改，先選「高渣古」，再選「高渣古改 · 鐳射發射器」。  
+**Hyaku Shiki / Hizack**　Both have weapon choices. For **Hizack Custom**, pick **Hizack** and then **Hizack Custom · Beam Launcher**.
+
+票數最多的戰場勝出。平票時首局由 1P 起計，往後每局順延一位，取首個投給平票戰場的選擇。  
+The most votes win. For a tie, read the votes in seat order and use the first vote for a tied stage. Start at seat 1 in round one, seat 2 in round two and so on, wrapping after seat 4.
+
+**操作**　切換到 PCSX2，用方向鍵及 I、J、K、L，或第一個手掣的十字掣及面掣。連線設定停用秘技和記憶卡。請勿暫停或讀取即時存檔。  
+**Controls**　Focus PCSX2. Use the first SDL controller’s D-pad and face buttons, or the arrow keys with **I** △, **J** □, **K** × and **L** ○. Mesh uses a temporary profile with cheats and memory cards disabled. The kit contains standard translations only. Mesh rejects unsupported images, including cheat editions. Avoid pausing or loading a save state.
+
+**語音及再戰**　在瀏覽器加入語音，可靜音或按住 V 發言，對戰時亦可按住 R3。四人完成一局後，核對結果碼，兩分鐘內全數同意便可留房再戰。  
+**Voice and rematch**　Join voice in the browser. You can listen, mute or hold **V** to talk. During battle you can also hold **R3**. If all four finish, compare result codes and vote within two minutes to play again in the same room.
+
+> **下次更新 · Team-only voice chat**  
+> 目前電腦版使用全房語音。下次更新計劃加入隊內語音，讓你只跟隊友通話。  
+> Desktop voice chat currently includes the whole room. The next Mesh update is planned to add team-only voice chat so you can talk privately with your teammate.
+
+### 一人斷線，電腦接手 · Mesh CPU takeover
+
+只限電腦版對戰進行中。一人斷線（包括房主），餘下三人必須對斷線座位及操作紀錄達成一致，Mesh 才會接手。再有一人斷線、紀錄不符或逾時，對戰即告結束。電腦接手打完一局後，請重新開四人房。
+
+During active desktop combat, if one player drops out, even the host, the three survivors must agree on the lost seat and input history. Mesh can then generate controls for that unit and finish the round as **2v1 + CPU**. A second loss, mismatch or timeout ends the battle. Stay connected during setup and results. **Create a new four-player room after a CPU finish.** The translation patch alone cannot take over a seat.
+
+### 連線貼士 · Connection tips
+
+- 找不到房間時，核對版本、網絡、模式及邀請。避免使用會隔離裝置的訪客 Wi-Fi。  
+  Check the version, LAN, mode and invitation. Avoid guest Wi-Fi that isolates devices. A green probe requires five replies with a median below 50 ms and a spread of at most 20 ms.
+- 快速配對只搜尋區域網絡內的公開房，優先選人數多、延遲低的房間。沒有合適房間時會建立公開房。  
+  **Quick match** prefers compatible public LAN rooms with more players, then lower latency. If none pass, it creates a public LAN room. There is no internet matchmaking.
+- 玩家編號及封鎖名單儲存在本機，請勿分享個人設定。  
+  Your random player ID and block list are local. Keep your profile private. You can block recent players after leaving.
+- 只測試連線時，所有電腦都要選取相同模式。Android 只可匯入、套用補丁及測試房間。  
+  Select **Room check** on every desktop for a 600-step test without PCSX2. [Android](Android.md) supports patching and room checks only. iOS and iPadOS are unsupported.
+
+<details>
+<summary>機體及戰場 · 47 selectable units and variants · 23 stages</summary>
+
+**Units and variants** · Gundam, Guncannon, GM, Zaku I, Zaku II, Char's Zaku, Gouf, Dom, Rick Dom, Gelgoog, Char's Gelgoog, Gyan, Gogg, Acguy, Z'Gok, Char's Z'Gok, Zock, Guntank, Zeong, Gundam Ground, GM Ground, Gundam Mk-II, GM II, Rick Dias, Hyaku Shiki, Nemo, Z Gundam, Methuss, Dijeh, Hizack, Galbaldy Beta, Marasai, Messala, Asshimar, Gaplant, Psycho Gundam, Gabthley, Hambrabi, Baund Doc, The O, Qubeley, Baund Doc (B), Rick Dias (B), Hizack (B), Super Gundam, Ball, G-Defenser
+
+**Stages** · Green Noa 1, Jaburo, Hong Kong City, Kilimanjaro, Moon, Inside Colony Laser, Orbit, Side 2 Area, Green Noa Sector, Zedan Gate, Gryps Sector, Kennedy Port, Dakar, Jaburo Below, Odessa, Belfast, Seattle, Grand Canyon, Ocean, Von Braun, Axis Sector, Jaburo 2, Black Sea Forest
+
+| Battle environment | Available units | Stages |
+| --- | --- | --- |
+| Ground | 44 | Green Noa 1, Jaburo, Hong Kong City, Kilimanjaro, Kennedy Port, Dakar, Odessa, Belfast, Seattle, Grand Canyon, Ocean, Jaburo 2, Black Sea Forest |
+| Space | 35 | Moon, Inside Colony Laser, Orbit, Side 2 Area, Green Noa Sector, Zedan Gate, Gryps Sector, Von Braun, Axis Sector |
+| Ground | 42 | Jaburo Below |
+
+Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom and Zeong require space. Some venues further restrict large units or underwater craft. The stage preview lists each valid choice. A (B) suffix distinguishes a second in-game variant with the same translated name. Mesh cancels the launch if the actual lineup differs. Rematch opens a new selection. All peers must stay connected during setup and at the results screen.
+
+</details>
+
+<a id="quick-guides"></a>
+
+## 台灣繁中 · 日本語
+
+**台灣繁中**　香港版請使用 v6-hk3，台灣版和英文版採用 v6-side7b。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.1、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+
+**日本語**　香港版は v6-hk3、台湾版と英語版は v6-side7b をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.1、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+
+<a id="disc-checks"></a>
+
+## 光碟核對 · ISO and patch checks
+
+PCSX2 的 CRC 只用來識別遊戲執行檔。匯入譯本時，Mesh 會核對整個 ISO 的 SHA-256。核對失敗時，請從日版原檔重做，切勿疊加補丁。  
+PCSX2 CRC identifies the game executable. Mesh checks the whole ISO by SHA-256. If it differs, start again from the original Japanese ISO. Never stack patches.
+
+**SLPS-25305 v1.01** · 日版原碟 / Original Japanese ISO  
+SHA-256 `b064e328e7137b30c4fc4ca68b4b395f357f4a597e7f88f3c5f3a912cae995b5`  
+CRC-32 `D49BFA19`
+
+| 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
+| --- | --- | --- | --- | --- |
+| zh-HK | v6-hk3 | `36936FE0` | `7B23FA01` | `53a26dd49697c41510ad170fb5a6a8c3d9a57f11aaac3e5c0841cc1a88efc91d` |
+| zh-TW | v6-side7b | `897E370B` | `5B644785` | `803cef659f90b5a1688522181242d38c22c640230564a24d4fef3c43948ed4f0` |
+| en | v6-side7b | `C362B340` | `8344B2E4` | `d5ba84b9eb9ce981b1d530bf81c18377895e2cc5d6cb6483c5565b576027804e` |
+
+| 補丁 · Patch | BPS SHA-256 |
+| --- | --- |
+| `Zeta-zh-HK.bps` | `675013d2ffb5c9fae1f87ef53e05d619ba429c9e1332d7c9ad9b1b0f56913901` |
+| `Zeta-zh-TW.bps` | `cce55f6746f01ac2543d01738dca36f7cc69a74319fc044de3d6bd0ecac80293` |
+| `Zeta-en.bps` | `a372dba191856b70f41a6cc1457064d8bfa8b0b0349096e83e668a0946dcc78f` |
+
+## 測試範圍 · What was tested
+
+四人投票測試涵蓋 23 個戰場的 998 種可用組合。完整同步對戰只在上一版 Mesh 0.7.0 的查布羅進行，4P 離開後由電腦接手。本版沒有重跑完整對戰。
+
+Automated four-peer voting covered 998 eligible stage, unit and weapon combinations across 23 stages. The previous Mesh 0.7.0 test used four Linux ARM64 virtual machines with mixed HK, TW and English copies on **Jaburo only**. During combat player four left, Mesh took over and all three remaining players finished with matching results.
+
+No full battle was repeated for Mesh 0.7.1. Full matches on Windows, native macOS, Linux x64 or four physical PCs were outside that test. Voice, rematches, physical controllers, Android devices and physical PS2 hardware were also outside its scope.
+
+## 翻譯與授權 · Translations and licensing
+
+**[支持我們 · Support CC Dev Project](https://ko-fi.com/ccdevprj)**
+
+鍾意《Zeta》嘅翻譯？歡迎留低少少心意，請我哋飲杯咖啡，或者請貓貓食零食。多謝你支持翻譯校對同四人連線測試！贊助全屬自願，補丁同 Mesh 都可以免費使用。
+
+Enjoying the Zeta translation? Leave a tip, buy us a coffee or treat the cats. Your support helps us review translations and test four-player matches. The patches and Mesh are free for everyone.
+
+[![Leave a tip, buy us a coffee or treat the cats on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ccdevprj)
+
+**© 2026 CC Dev Project** · [CC Dev Project Noncommercial License 1.0](LICENSE.md)
+
+歡迎為本授權涵蓋的作品建立分支、翻譯及免費分享。請保留署名和授權條款，註明修改內容。**禁止商業銷售本授權涵蓋的全部或任何部分。**
+
+You may fork and translate the covered work and share your changes for free. Credit CC Dev Project, identify changes, label unofficial versions and keep the license and applicable third-party notices. Share your changes under the same terms. **Commercial sale of any covered part is prohibited**, including paid downloads, subscriptions, bundles and preinstalled copies.
+
+翻訳やフォークを歓迎します。クレジットとライセンスを残し、変更点を明記したうえで無料で配布してください。**対象物の全部または一部の商業販売は禁止です。**
+
+Independent fan project. The terms cover CC Dev Project’s original contributions to this revision. Earlier grants remain valid. Third-party components, fonts, game content and trademarks remain subject to their owners’ rights.
