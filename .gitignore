@@ -1,0 +1,10 @@
+# Only player guides, screenshots and the license belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/Android.md
+!/LICENSE.md
+!/Mesh-EN.png
+!/Mesh-Lobby.png
+!/Mesh-TW.png
+!/Patcher.png
