@@ -1,19 +1,26 @@
 # PS2 · Z Gundam · A.E.U.G. vs. Titans
 
-**[下載 · Download Zeta Mesh 0.7.2](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.2)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download Zeta Mesh 0.7.3](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.3)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.30.1.zip` · Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.2 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.2 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.30.2.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.3 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.3 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.30.1**　HK v6-hk3 · TW v6-side7b · EN v6-en2  
+**翻譯套裝 · Translation set 2026.12.30.2**　HK v6-hk4 · TW v6-tw2 · EN v6-en3  
 **日版 PS2 · Japanese PS2**　SLPS-25305 v1.01
 
-英文版已修正隨機機師名同預設排名嘅亂碼。輸入機師名時揀 Auto，再按 ○ 可以換名。港版同台版嘅翻譯檔維持不變，毋須重新製作 ISO。仍有部分日文。遊戲、BIOS 同模擬器需自備。  
-The English edition fixes unreadable random pilot names and default rankings. Choose Auto at name entry and press ○ again to cycle. HK and TW patches are unchanged. Keep your existing HK v6-hk3 or TW v6-side7b disc. Some Japanese text remains. Supply your own game, BIOS and emulator.
+**每種語言只需一個 ISO · One ISO per language**
+
+- **單機**　直接開啟譯本，在主選單用 1P 按 **SELECT** 開秘技選單。↑↓ 揀項目，←→ 改設定，△ 全關，× 返回。請另存進度。
+- **連線**　四人更新至同一版電腦 Mesh，各自匯入平時單機用嘅譯本。每人可以用唔同語言。開局同留房再戰都會自動清除七項秘技並鎖住選單。檢查失敗會停止對戰。
+- **Offline**　Start the ISO directly. At the main menu press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
+- **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
+
+英文版已修正隨機機師名同預設排名嘅亂碼。輸入機師名時揀 Auto，再按 ○ 可以換名。仍有部分日文。遊戲、BIOS 同模擬器需自備。  
+The English edition fixes unreadable random pilot names and default rankings. Choose Auto at name entry and press ○ again to cycle. Some Japanese text remains. Supply your own game, BIOS and emulator.
 
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
@@ -22,8 +29,8 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
 
 1. 核對自己備份的**未修改日版 ISO**，預留至少 4 GB。每次更新或轉換語言都要由原檔重新製作。  
    Check your own **clean Japanese SLPS-25305 v1.01** image against the [ISO hashes](#disc-checks). Leave at least 4 GB free per copy. Keep the original. Always repatch from it when updating or switching languages.
-2. **自己玩**　解壓縮翻譯套裝，在該資料夾開啟終端機。以下為香港版例子，請代入原檔路徑及新檔名。  
-   **Solo play**　Extract the translation ZIP. Open a terminal in that folder and run this HK example with your own source path and a new output filename. On Windows use `py -3` in place of `python3`.
+2. **製作譯本**　解壓縮翻譯套裝，喺 Apps 揀系統同語言，雙擊光碟圖示，揀原檔另存新檔。亦可以使用下方 Python 3.10+ 指令。  
+   **Patch your ISO**　Extract the translation ZIP. Under Apps, pick your platform and language, double-click the disc icon and save a new file. For Linux or command-line use, run this Python 3.10+ example from the extracted folder. On Windows use `py -3` in place of `python3`.
 
    ```sh
    python3 apply.py "Original.iso" Zeta-zh-HK.bps "Zeta-zh-HK.iso"
@@ -34,8 +41,8 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
 3. **跟朋友玩**　Mesh 已包括同一套補丁。選擇原碟及翻譯語言，開房或加入時會另存副本。也可以直接選擇下表核對無誤的譯本。  
    **Playing with friends**　Mesh includes the same patches. Select the original and a patch language. Mesh makes a separate copy when you host or join. An imported ISO matching the table keeps its own game language.
 
-畫面示例來自上一版，版本號以本頁為準。  
-Screenshots show the previous interface. Use the version numbers above.
+畫面示例來自較早版本，版本號以本頁為準。  
+Screenshots show an earlier interface. Use the version numbers above.
 
 <img src="Patcher.png" width="640" alt="Zeta Mesh desktop ISO and patch language controls" />
 
@@ -44,7 +51,7 @@ Screenshots show the previous interface. Use the version numbers above.
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.2**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.3**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
@@ -83,7 +90,7 @@ Extract the whole desktop ZIP and keep the local control page open. On Apple sil
 The most votes win. For a tie, read the votes in seat order and use the first vote for a tied stage. Start at seat 1 in round one, seat 2 in round two and so on, wrapping after seat 4.
 
 **操作**　切換到 PCSX2，用方向鍵及 I、J、K、L，或第一個手掣的十字掣及面掣。連線設定停用秘技和記憶卡。請勿暫停或讀取即時存檔。  
-**Controls**　Focus PCSX2. Use the first SDL controller’s D-pad and face buttons, or the arrow keys with **I** △, **J** □, **K** × and **L** ○. Mesh uses a temporary profile with cheats and memory cards disabled. The kit contains standard translations only. Mesh rejects unsupported images, including cheat editions. Avoid pausing or loading a save state.
+**Controls**　Focus PCSX2. Use the first SDL controller’s D-pad and face buttons, or the arrow keys with **I** △, **J** □, **K** × and **L** ○. Mesh uses a temporary profile with cheats and memory cards disabled. The kit contains unified translations only. Mesh rejects unsupported images, including cheat editions. Avoid pausing or loading a save state.
 
 **語音及再戰**　在瀏覽器加入語音，可靜音或按住 V 發言，對戰時亦可按住 R3。四人完成一局後，核對結果碼，兩分鐘內全數同意便可留房再戰。  
 **Voice and rematch**　Join voice in the browser. You can listen, mute or hold **V** to talk. During battle you can also hold **R3**. If all four finish, compare result codes and vote within two minutes to play again in the same room.
@@ -130,9 +137,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　香港版請使用 v6-hk3，台灣版請使用 v6-side7b，英文版請使用 v6-en2。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.2、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　香港版請使用 v6-hk4，台灣版請使用 v6-tw2，英文版請使用 v6-en3。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.3、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
 
-**日本語**　香港版は v6-hk3、台湾版は v6-side7b、英語版は v6-en2 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.2、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　香港版は v6-hk4、台湾版は v6-tw2、英語版は v6-en3 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.3、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
 
 <a id="disc-checks"></a>
 
@@ -147,23 +154,24 @@ CRC-32 `D49BFA19`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | v6-hk3 | `36936FE0` | `7B23FA01` | `53a26dd49697c41510ad170fb5a6a8c3d9a57f11aaac3e5c0841cc1a88efc91d` |
-| zh-TW | v6-side7b | `897E370B` | `5B644785` | `803cef659f90b5a1688522181242d38c22c640230564a24d4fef3c43948ed4f0` |
-| en | v6-en2 | `949384CB` | `7239D56D` | `e178339d25231c9216f22bd7a53eb10daf5d7eb61df3cb273beb0cc96a61df3b` |
+| zh-HK | v6-hk4 | `56F3B902` | `CDE6ED9A` | `2d892c1abf01a5fe8ae6bed0e31794c0c74df9b32341af67a8339f2682fd0085` |
+| zh-TW | v6-tw2 | `13C15A3E` | `3E068217` | `f8105862411889678ee737f5db3c9edd559755319916be5ee9c2deb300d0f1d4` |
+| en | v6-en3 | `92312471` | `00F58EBD` | `f384d07f6d197f355540c14c5544dc860836aeca6dfe068666914795b5741d60` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `Zeta-zh-HK.bps` | `675013d2ffb5c9fae1f87ef53e05d619ba429c9e1332d7c9ad9b1b0f56913901` |
-| `Zeta-zh-TW.bps` | `cce55f6746f01ac2543d01738dca36f7cc69a74319fc044de3d6bd0ecac80293` |
-| `Zeta-en.bps` | `0eb85e8ced6bcb32dd7c07af156e4f81d6cd55a80cb6e52c09be979dfb3a6fe8` |
+| `Zeta-zh-HK.bps` | `35547519ae9c8a039511d4ba2d579e6877a40a50374d48d36090b5e85c1ffc29` |
+| `Zeta-zh-TW.bps` | `b7350f1caa12b16bf168115d1d9abef699b7d947cfdcfa81016ca37085fe6010` |
+| `Zeta-en.bps` | `f0eeed5c7262a19a12113433b9f00384554b39a5a603baaacd6e0b376711cfe9` |
 
 ## 測試範圍 · What was tested
 
-四人投票測試涵蓋 23 個戰場的 998 種可用組合。完整同步對戰只在上一版 Mesh 0.7.0 的查布羅進行，4P 離開後由電腦接手。本版沒有重跑完整對戰。
+四人投票測試涵蓋 23 個戰場的 998 種可用組合。
 
 Automated four-peer voting covered 998 eligible stage, unit and weapon combinations across 23 stages. The previous Mesh 0.7.0 test used four Linux ARM64 virtual machines with mixed HK, TW and English copies on **Jaburo only**. During combat player four left, Mesh took over and all three remaining players finished with matching results.
 
-No full battle was repeated for Mesh 0.7.2. Full matches on Windows, native macOS, Linux x64 or four physical PCs were outside that test. Voice, rematches, physical controllers, Android devices and physical PS2 hardware were also outside its scope.
+今版已用四部 Linux ARM64 虛擬機，以香港繁中、台灣繁中同英文混合連線，完成一場 PCSX2 對戰同一次留房再戰，並逐幀核對秘技鎖定狀態。  
+Four Linux ARM64 virtual machines completed a mixed-language PCSX2 match and a same-room rematch. Each player’s built-in cheat lock was checked every frame. This test covered one setup. Physical handhelds, cross-platform matches, voice and disconnect recovery were outside this run.
 
 ## 翻譯與授權 · Translations and licensing
 
