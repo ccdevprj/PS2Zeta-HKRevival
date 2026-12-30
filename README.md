@@ -1,15 +1,15 @@
 # PS2 · Z Gundam · A.E.U.G. vs. Titans
 
-**[下載 · Download Zeta Mesh 0.7.3](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.3)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download Zeta Mesh 0.7.4](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.4)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.30.2.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.3 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.3 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.30.4.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.4 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.4 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.30.2**　HK v6-hk4 · TW v6-tw2 · EN v6-en3  
+**翻譯套裝 · Translation set 2026.12.30.4**　HK v6-hk5 · TW v6-tw3 · EN v6-en4  
 **日版 PS2 · Japanese PS2**　SLPS-25305 v1.01
 
 **每種語言只需一個 ISO · One ISO per language**
@@ -19,8 +19,13 @@
 - **Offline**　Start the ISO directly. At the main menu press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
 - **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
 
-英文版已修正隨機機師名同預設排名嘅亂碼。輸入機師名時揀 Auto，再按 ○ 可以換名。仍有部分日文。遊戲、BIOS 同模擬器需自備。  
-The English edition fixes unreadable random pilot names and default rankings. Choose Auto at name entry and press ○ again to cycle. Some Japanese text remains. Supply your own game, BIOS and emulator.
+### 今次更新 · What changed
+
+三個版本都補上登記人數、戰績同未讀訊息等提示，亦更新咗任務面板。Android 版已修正讀取英文版本號時可能令連線功能啟動失敗嘅問題。  
+All three editions add lobby and results text, unread mail counts and mission panel corrections. The Android network component now starts correctly when loading the English edition alongside HK and TW.
+
+輸入機師名時揀「隨機」或 Auto，再按 ○ 換名。仍有部分日文，請自備遊戲、BIOS 同模擬器。  
+Choose Auto at pilot name entry and press ○ again to cycle names. Some Japanese remains. Supply your own game, BIOS and emulator.
 
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
@@ -51,7 +56,7 @@ Screenshots show an earlier interface. Use the version numbers above.
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.3**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.4**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
@@ -137,9 +142,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　香港版請使用 v6-hk4，台灣版請使用 v6-tw2，英文版請使用 v6-en3。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，使用 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.3、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　三種語言都已補上登錄人數、戰績和未讀訊息等提示，並更新任務面板。Android 版修正了讀取英文版版本號時可能導致連線功能無法啟動的問題。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，在 Apps 資料夾中選取對應的修補程式，或以 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.4、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
 
-**日本語**　香港版は v6-hk4、台湾版は v6-tw2、英語版は v6-en3 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.3、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　香港版は v6-hk5、台湾版は v6-tw3、英語版は v6-en4 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.4、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
 
 <a id="disc-checks"></a>
 
@@ -154,15 +159,15 @@ CRC-32 `D49BFA19`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | v6-hk4 | `56F3B902` | `CDE6ED9A` | `2d892c1abf01a5fe8ae6bed0e31794c0c74df9b32341af67a8339f2682fd0085` |
-| zh-TW | v6-tw2 | `13C15A3E` | `3E068217` | `f8105862411889678ee737f5db3c9edd559755319916be5ee9c2deb300d0f1d4` |
-| en | v6-en3 | `92312471` | `00F58EBD` | `f384d07f6d197f355540c14c5544dc860836aeca6dfe068666914795b5741d60` |
+| zh-HK | v6-hk5 | `622AD54A` | `FDF10531` | `3d157e4910b10ce23ec540c477b1a2c73bb0b5d22f4f9d90682aca3fac84d0a9` |
+| zh-TW | v6-tw3 | `F2833776` | `7FF729D8` | `144f6b59b987ff220d0a1bff374ab1ca64c5c6f0f6e719c6819f8bb8415cdea4` |
+| en | v6-en4 | `98B94F0B` | `43928FFD` | `0dda4ad3a9ed8bcdc72b8aeb15703758639d647b1026bfd75600c7e8f1453033` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `Zeta-zh-HK.bps` | `35547519ae9c8a039511d4ba2d579e6877a40a50374d48d36090b5e85c1ffc29` |
-| `Zeta-zh-TW.bps` | `b7350f1caa12b16bf168115d1d9abef699b7d947cfdcfa81016ca37085fe6010` |
-| `Zeta-en.bps` | `f0eeed5c7262a19a12113433b9f00384554b39a5a603baaacd6e0b376711cfe9` |
+| `Zeta-zh-HK.bps` | `005c63d5a6e85660a71342a016854a4c22c169c4b6b5ece3285922393c8cf372` |
+| `Zeta-zh-TW.bps` | `813474a1ec93c9a7adcb87c5a90a793d30ae2e3e87f37fb90567d73cba3f8caf` |
+| `Zeta-en.bps` | `cd15d848331e81394936beb042886fcc532369b29f0611a26189f3cb5c32149c` |
 
 ## 測試範圍 · What was tested
 
