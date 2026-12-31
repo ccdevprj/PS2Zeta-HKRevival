@@ -1,15 +1,15 @@
 # PS2 · Z Gundam · A.E.U.G. vs. Titans
 
-**[下載 · Download Zeta Mesh 0.7.5](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.5)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
+**[下載 · Download Zeta Mesh 0.7.6](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.6)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
 | --- | --- |
-| 單機翻譯 · Offline patching | `Zeta-translations-2026.12.31.1.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
-| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.5 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
-| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.5 · Android 9+ ARM64 |
+| 單機翻譯 · Offline patching | `Zeta-Patchers-HK-v6-TW-v6-EN-v6.zip` · macOS 12+ Universal / Windows x64 / Python 3.10+ |
+| 四人對戰 · Desktop 2v2 | Zeta Mesh 0.7.6 · macOS ARM64 / Windows x64 / Linux x64 or ARM64 |
+| 匯入及連線測試 · Import and room checks | Zeta Mesh 0.7.6 · Android 9+ ARM64 |
 | 檔案核對 · Verify downloads | `SHA256SUMS.txt` |
 
-**翻譯套裝 · Translation set 2026.12.31.1**　HK v6-hk6 · TW v6-tw4 · EN v6-en5  
+**HK v6 · TW v6 · EN v6**　·　[遊戲畫面 · Gameplay](#gameplay)  
 **日版 PS2 · Japanese PS2**　SLPS-25305 v1.01
 
 **每種語言只需一個 ISO · One ISO per language**
@@ -19,7 +19,13 @@
 - **Offline**　Start the ISO directly. At the main menu or while the mission map is idle, press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
 - **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
 
-### 今次更新 · What changed
+## 今次更新 · What changed
+
+今次統一咗翻譯版本號碼，亦加咗十張香港版遊戲畫面。如果現有譯本嘅 SHA-256 同下表一致，就可以繼續用，毋須改名或者再套補丁。連線時請四位玩家一齊更新電腦版 Mesh。
+
+This update simplifies translation labels and adds ten HK gameplay screenshots. The game data is unchanged from [the previous release](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.5). If your ISO matches the full SHA-256 below, keep it. No renaming or repatching is needed. All four desktop players should update Mesh together.
+
+## 任務模式 · Mission Mode
 
 香港版補回任務劇情同目標嘅廣東話翻譯。三個版本由設定返回主選單後都可以再用 SELECT。開啟分數秘技後，過關賺到超過 9,999 嘅分數會保留。  
 The HK edition adds Cantonese story captions and mission objectives. In all three editions, SELECT works after leaving Settings and the points option preserves scores above 9,999.
@@ -30,6 +36,20 @@ Choose Auto at pilot name entry and press ○ again to cycle names. Some Japanes
 下載後，用發佈頁的 SHA-256 核對 `SHA256SUMS.txt`，再按檔名核對 ZIP 或 APK。核對失敗請勿使用。  
 First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match your ZIP or APK by filename. If the hashes differ, stop and download again.
 
+<a id="gameplay"></a>
+
+## 遊戲畫面 · Gameplay
+
+**HK v6**　·　PCSX2 2.8.2　·　任務模式 · Mission Mode　·　[下載 · Download](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.6)
+
+| 任務過程 · Campaign | 出擊與戰果 · Battles and results |
+| --- | --- |
+| [![Lunar combat](https://github.com/user-attachments/assets/43e79aac-1482-4618-89d1-3d09bd8316c7)](https://github.com/user-attachments/assets/43e79aac-1482-4618-89d1-3d09bd8316c7)<br>月面戰鬥 · Lunar combat | [![Second sortie](https://github.com/user-attachments/assets/ed3bc4b3-281b-4190-80e6-dda13b4220a6)](https://github.com/user-attachments/assets/ed3bc4b3-281b-4190-80e6-dda13b4220a6)<br>第二次出擊 · Second sortie |
+| [![Story subtitles](https://github.com/user-attachments/assets/04861792-6731-4ff3-8322-1738a121bbf8)](https://github.com/user-attachments/assets/04861792-6731-4ff3-8322-1738a121bbf8)<br>宇宙世紀 0087 · Story subtitles | [![AEUG mission map](https://github.com/user-attachments/assets/d35370dc-d472-4eb0-be54-013677d97d6c)](https://github.com/user-attachments/assets/d35370dc-d472-4eb0-be54-013677d97d6c)<br>奧干作戰地圖 · AEUG mission map |
+| [![Training manoeuvres](https://github.com/user-attachments/assets/538f2ef0-f485-4ef9-8ac3-3422935b1bd8)](https://github.com/user-attachments/assets/538f2ef0-f485-4ef9-8ac3-3422935b1bd8)<br>訓練場機動 · Training manoeuvres | [![Mission success](https://github.com/user-attachments/assets/e5303c57-b9b9-4851-81b0-5708a6d426b1)](https://github.com/user-attachments/assets/e5303c57-b9b9-4851-81b0-5708a6d426b1)<br>作戰成功 · Mission success |
+| [![Battle report](https://github.com/user-attachments/assets/d9ca0cfd-1ce3-4d82-baff-13a4f46f5759)](https://github.com/user-attachments/assets/d9ca0cfd-1ce3-4d82-baff-13a4f46f5759)<br>首戰戰果 · Battle report | [![Points carried forward](https://github.com/user-attachments/assets/7210fba5-d4c7-41a0-aa9f-b690f79b10d5)](https://github.com/user-attachments/assets/7210fba5-d4c7-41a0-aa9f-b690f79b10d5)<br>過關後保留 10,009 點 · Points carried forward |
+| [![Next mission briefing](https://github.com/user-attachments/assets/a03bd037-f188-4734-b431-e6c08e29aab1)](https://github.com/user-attachments/assets/a03bd037-f188-4734-b431-e6c08e29aab1)<br>下一關作戰說明 · Next mission briefing | [![Offline practice menu](https://github.com/user-attachments/assets/34ff5413-db17-4fc1-998d-d3370b4e3970)](https://github.com/user-attachments/assets/34ff5413-db17-4fc1-998d-d3370b4e3970)<br>任務地圖秘技選單 · Offline practice menu |
+
 ## 製作翻譯版 · Patch your disc
 
 1. 核對自己備份的**未修改日版 ISO**，預留至少 4 GB。每次更新或轉換語言都要由原檔重新製作。  
@@ -38,7 +58,7 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
    **Patch your ISO**　Extract the translation ZIP. Under Apps, pick your platform and language, double-click the disc icon and save a new file. For Linux or command-line use, run this Python 3.10+ example from the extracted folder. On Windows use `py -3` in place of `python3`.
 
    ```sh
-   python3 apply.py "Original.iso" Zeta-zh-HK.bps "Zeta-zh-HK.iso"
+   python3 apply.py "Original.iso" Zeta-zh-HK-v6.bps "Zeta-zh-HK-v6.iso"
    ```
 
    台灣版及英文版請按下表更換 BPS 檔及輸出檔名。完成核對後，用模擬器開啟新 ISO。  
@@ -49,32 +69,32 @@ First check `SHA256SUMS.txt` against the SHA-256 on the release page. Then match
 畫面示例來自較早版本，版本號以本頁為準。  
 Screenshots show an earlier interface. Use the version numbers above.
 
-<img src="Patcher.png" width="640" alt="Zeta Mesh desktop ISO and patch language controls" />
+<img src="https://github.com/user-attachments/assets/649f65b6-bd76-482f-87da-cbdd840a9c75" width="544" alt="Zeta HK v6 macOS patcher and output filename" />
 
 *圖中的檔名和網絡地址只供示範。請選擇本機 ISO 或貼上完整路徑，並選擇自己的區域網絡。*  
 *The screenshots use an example filename and LAN address. Browse for your ISO or paste its full path, then select your own network.*
 
 ## 四人對戰 · Desktop LAN 2v2
 
-四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.5**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
+四位玩家各用一部電腦，在同一個可信任的私人區域網絡使用 **Zeta Mesh 0.7.6**。全房可混用港、台及英文譯本。介面、遊戲、溝通及房間語言可分開選擇。  
 Use **four desktops on one trusted LAN**, all with the same game, Mesh version and mode. Each player has their own view. HK, TW and English ISOs work together. You can switch the interface between 香港繁中, 台灣繁中 and English independently of the ISO, spoken language and room preference.
 
 解壓縮整個套裝，開啟程式，保留本機瀏覽器控制頁。  
 Extract the whole desktop ZIP and keep the local control page open. On Apple silicon open `Zeta Mesh.app` (ad hoc signature), on Windows x64 run `ZetaMesh.exe` (unsigned), or on Linux start `./zetamesh` from the folder for your architecture.
 
-<img src="Mesh-Lobby.png" width="720" alt="Zeta Mesh 香港繁中四人對戰設定" />
+<img src="https://github.com/user-attachments/assets/5c9fbd88-411f-4e1c-9d04-aa1f6f49aed3" width="720" alt="Zeta Mesh 香港繁中四人對戰設定" />
 
 <details>
 <summary>台灣繁中 · 查看對戰設定</summary>
 
-<img src="Mesh-TW.png" width="720" alt="Zeta Mesh 台灣繁中介面" />
+<img src="https://github.com/user-attachments/assets/59cc6bcb-b2c8-412e-b4c8-3c5a0ec1facd" width="720" alt="Zeta Mesh 台灣繁中介面" />
 
 </details>
 
 <details>
 <summary>English · View desktop setup</summary>
 
-<img src="Mesh-EN.png" width="720" alt="Zeta Mesh desktop setup in English" />
+<img src="https://github.com/user-attachments/assets/de942f4d-024a-4b02-bf42-198e0032a3bc" width="720" alt="Zeta Mesh desktop setup in English" />
 
 </details>
 
@@ -142,9 +162,9 @@ Ground and space use different rosters. Gouf and Dom are ground units. Rick Dom 
 
 ## 台灣繁中 · 日本語
 
-**台灣繁中**　從設定返回主選單後也能按 SELECT 開啟密技。啟用分數密技時，超過 9,999 的分數會保留。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，在 Apps 資料夾中選取對應的修補程式，或以 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.5、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
+**台灣繁中**　從設定返回主選單後也能按 SELECT 開啟密技。啟用分數密技時，超過 9,999 的分數會保留。部分內容仍為日文。請核對自己備份的日版 SLPS-25305 v1.01 原始 ISO 與下方 SHA-256。單機版請解壓縮翻譯套件，在 Apps 資料夾中選取對應的修補程式，或以 Python 3.10 以上版本執行 `apply.py`，台灣版選 `Zeta-zh-TW-v6.bps`。更新或切換語言時請從原始 ISO 重新製作。四人對戰請在同一個可信任的區域網路上，使用四台電腦、Zeta Mesh 0.7.6、PCSX2 2.8.2 和各自的 4 MiB BIOS。可混用三種譯本。房主建立私人房間，其他人貼上邀請後加入。投票選擇場地後選機體。選「高薩克」再選「高薩克改 · 光束發射器」即可使用高薩克改。對戰中一人離線，其餘三人同步一致時可由電腦接手。第二人離線、紀錄不符或逾時即結束，電腦接手後請另開新房。Android 僅支援套用補丁及房間測試，未支援 iOS 和 iPadOS。
 
-**日本語**　香港版は v6-hk6、台湾版は v6-tw4、英語版は v6-en5 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.5、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
+**日本語**　香港版は v6、台湾版は v6、英語版は v6 をお使いください。一部に日本語が残ります。ご自身の日本版 SLPS-25305 v1.01 から作成した未変更の ISO と下記の SHA-256 を照合してください。オフライン用には翻訳 ZIP を展開し、Python 3.10 以降で `apply.py` を実行します。更新や言語変更の際は必ず元の ISO から作り直してください。対戦は同じ信頼できる LAN 上の PC 4台で行い、各自が Zeta Mesh 0.7.6、PCSX2 2.8.2、4 MiB の BIOS を用意します。翻訳言語はプレイヤーごとに選べます。非公開ルームの招待を仲間だけに送り、ステージ投票後に機体と武器を選んでください。対戦中に1人が切断した場合、残る3人の記録が一致すると CPU が引き継ぎます。2人目の切断、記録の不一致、タイムアウトで試合は終了します。CPU が引き継いだ試合の後は新しいルームを作成してください。Android はパッチ適用と接続テストのみ対応し、iOS と iPadOS は非対応です。
 
 <a id="disc-checks"></a>
 
@@ -159,17 +179,20 @@ CRC-32 `D49BFA19`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | v6-hk6 | `9754ADFA` | `30891A5F` | `383f05f1c0ac150e28721a93fe282c75fa4690137593eb2fe3453cd79880b558` |
-| zh-TW | v6-tw4 | `4F57247D` | `CF8F780F` | `5190ecc2dea071497eb4d34daffaa4b7859fcb5f2969ac99585ce4edd215c4ea` |
-| en | v6-en5 | `25695BC0` | `3ADCD162` | `a956873a5f7bb9df4b2d579685c766a4555c54d9992f6bb666c0cf3efbdfa388` |
+| zh-HK | v6 | `9754ADFA` | `30891A5F` | `383f05f1c0ac150e28721a93fe282c75fa4690137593eb2fe3453cd79880b558` |
+| zh-TW | v6 | `4F57247D` | `CF8F780F` | `5190ecc2dea071497eb4d34daffaa4b7859fcb5f2969ac99585ce4edd215c4ea` |
+| en | v6 | `25695BC0` | `3ADCD162` | `a956873a5f7bb9df4b2d579685c766a4555c54d9992f6bb666c0cf3efbdfa388` |
 
 | 補丁 · Patch | BPS SHA-256 |
 | --- | --- |
-| `Zeta-zh-HK.bps` | `d3a74cfdd0556be3bc7931730070666baa0819b6f9b2ca3e989c96855e29cd24` |
-| `Zeta-zh-TW.bps` | `9f7578f626cf99e0d7ebc300441c68a9fd2dc9d9ba1700e94cf4aace3a5d8436` |
-| `Zeta-en.bps` | `8de8bdce89d6fda331b0087e4e79828e2400026861ef075e6df54dfc9bde946a` |
+| `Zeta-zh-HK-v6.bps` | `d3a74cfdd0556be3bc7931730070666baa0819b6f9b2ca3e989c96855e29cd24` |
+| `Zeta-zh-TW-v6.bps` | `9f7578f626cf99e0d7ebc300441c68a9fd2dc9d9ba1700e94cf4aace3a5d8436` |
+| `Zeta-en-v6.bps` | `8de8bdce89d6fda331b0087e4e79828e2400026861ef075e6df54dfc9bde946a` |
 
 ## 測試範圍 · What was tested
+
+今次已核對三個版本嘅補丁、譯本匯入同連線秘技鎖定。未有再做四人實戰或手提機實機測試。  
+This release passed patching, import and automated match and rematch cheat checks in all three languages. No new four-player session or physical handheld test was run.
 
 四人投票測試涵蓋 23 個戰場的 998 種可用組合。
 
