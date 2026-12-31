@@ -1,21 +1,21 @@
-# Zeta Mesh 0.7.4 · Android ARM64
+# Zeta Mesh 0.7.5 · Android ARM64
 
-**Android 9+**　·　`org.ccdev.zetamesh`　·　[下載 · Download](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.4)  
-**Translation set 2026.12.30.4**　·　HK v6-hk5 · TW v6-tw3 · EN v6-en4
+**Android 9+**　·　`org.ccdev.zetamesh`　·　[下載 · Download](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.5)  
+**Translation set 2026.12.31.1**　·　HK v6-hk6 · TW v6-tw4 · EN v6-en5
 
 Android 只支援套用補丁及四人房間連線測試。同步對戰及電腦接手功能需要四部電腦。  
 Android supports **patching and room checks only**. Synchronized matches and CPU takeover require [four desktops](README.md). iOS and iPadOS are unsupported.
 
-三種語言都可以直接匯入今版譯本。單機請在模擬器重新開機，主選單按 1P **SELECT**。  
-All three editions use the same discs as desktop Mesh. To use the offline menu, boot the ISO directly in your emulator and press player 1 **SELECT** at the main menu. Skip old save states.
+三種語言都可以直接匯入今版譯本。單機請在模擬器重新開機，喺主選單或任務地圖等候操作時按 1P **SELECT**。  
+All three editions use the same discs as desktop Mesh. To use the offline menu, boot the ISO directly in your emulator and press player 1 **SELECT** at the main menu or while the mission map is idle. Skip old save states.
 
-今版已修正 Android 連線功能啟動時讀取英文版本號嘅問題。更新後請重新匯入今版譯本。  
-This release fixes an Android startup error caused by the English edition number. Import a current ISO after updating.
+香港版補回任務劇情同目標嘅廣東話翻譯。三個版本由設定返回主選單後都可以再用 SELECT。開啟分數秘技後，過關賺到超過 9,999 嘅分數會保留。  
+The HK edition adds Cantonese story captions and mission objectives. In all three editions, SELECT works after leaving Settings and the points option preserves scores above 9,999.
 
 ## 安裝及匯入 · Install and import
 
 1. 先核對發佈頁及 `SHA256SUMS.txt` 的 SHA-256，再按檔名核對 APK。預留至少 4 GB。  
-   Check `SHA256SUMS.txt` against the release page, then verify `Zeta-Mesh-0.7.4-android-arm64.apk` before installing. Leave at least 4 GB free.
+   Check `SHA256SUMS.txt` against the release page, then verify `Zeta-Mesh-0.7.5-android-arm64.apk` before installing. Leave at least 4 GB free.
 2. 介面及遊戲語言分開設定。選香港繁中、台灣繁中或英文，再匯入自己備份的日版 SLPS-25305 v1.01 原檔。  
    Choose the interface independently of the game language. Pick HK, TW or English for your game and import your own clean Japanese SLPS-25305 v1.01 ISO.
 3. 已製作譯本可選「已翻譯 ISO」。重新匯入會取代程式內的副本。更新、轉語言或核對失敗時，請由日版原檔重新製作。  
@@ -23,8 +23,8 @@ This release fixes an Android startup error caused by the English edition number
 
 ## 建立私人房 · Check a private room
 
-- 四人使用同一個可信任的私人 Wi-Fi 和 Zeta Mesh 0.7.4。電腦版要選「只測試連線」。  
-  Use the same trusted private Wi-Fi and Zeta Mesh 0.7.4 on all four devices. Set any desktops to **Room check**.
+- 四人使用同一個可信任的私人 Wi-Fi 和 Zeta Mesh 0.7.5。電腦版要選「只測試連線」。  
+  Use the same trusted private Wi-Fi and Zeta Mesh 0.7.5 on all four devices. Set any desktops to **Room check**.
 - 房主只把私人房的完整 `zgp://` 邀請傳給三位朋友。其餘三人貼上邀請，測速後加入。  
   Host a private room and send the full `zgp://` invitation only to your three friends. Guests paste it, check the connection and join.
 - 保持程式開啟。成功後四人可於兩分鐘內選擇再測試。清除程式資料會移除本機玩家編號、封鎖名單及匯入的副本。  
@@ -41,9 +41,9 @@ CRC-32 `D49BFA19`
 
 | 譯本 · Language | 修訂 · Revision | PCSX2 CRC | ISO CRC-32 | 翻譯版 · Translated ISO SHA-256 |
 | --- | --- | --- | --- | --- |
-| zh-HK | v6-hk5 | `622AD54A` | `FDF10531` | `3d157e4910b10ce23ec540c477b1a2c73bb0b5d22f4f9d90682aca3fac84d0a9` |
-| zh-TW | v6-tw3 | `F2833776` | `7FF729D8` | `144f6b59b987ff220d0a1bff374ab1ca64c5c6f0f6e719c6819f8bb8415cdea4` |
-| en | v6-en4 | `98B94F0B` | `43928FFD` | `0dda4ad3a9ed8bcdc72b8aeb15703758639d647b1026bfd75600c7e8f1453033` |
+| zh-HK | v6-hk6 | `9754ADFA` | `30891A5F` | `383f05f1c0ac150e28721a93fe282c75fa4690137593eb2fe3453cd79880b558` |
+| zh-TW | v6-tw4 | `4F57247D` | `CF8F780F` | `5190ecc2dea071497eb4d34daffaa4b7859fcb5f2969ac99585ce4edd215c4ea` |
+| en | v6-en5 | `25695BC0` | `3ADCD162` | `a956873a5f7bb9df4b2d579685c766a4555c54d9992f6bb666c0cf3efbdfa388` |
 
 [台灣繁中・日本語・完整說明 · Full guide and test limits](README.md)  
 © 2026 CC Dev Project · [CC Dev Project Noncommercial License 1.0](LICENSE.md)
