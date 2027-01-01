@@ -1,5 +1,16 @@
 # PS2 · Z Gundam · A.E.U.G. vs. Titans
 
+> [!TIP]
+> **[Mac 0.9.0 + Android 0.8.0 · 對戰預覽版 · Battle preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview)**　·　[圖文教學 · Illustrated guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.0-preview/Zeta-Mesh-0.9.0-Android-Mac-Guides.zip)
+>
+> 同朋友對戰，兩邊都要用預覽版。第一次玩建議連同一個 Wi-Fi，Mac 開私人房，揀單挑或者每邊加一個電腦隊友。解壓教學檔後，開啟 `START-HERE.txt`。
+>
+> 雙方請使用預覽版。Mac 與 RG477M 已在同一個 Wi-Fi 完成對戰與同房再戰，遊戲速度約為正常的一半。尚未實測 5G 或四位真人連線。
+>
+> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. A Mac and RG477M completed a match and rematch at roughly half speed. 5G and four separate players still need testing. Extract the guide ZIP and open `START-HERE.txt` for HK, TW or English instructions.
+
+## 0.7.6 · 穩定版及翻譯工具 · Stable apps and patchers
+
 **[下載 · Download Zeta Mesh 0.7.6](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.6)**　·　[Android](Android.md)　·　[台灣繁中 / 日本語](#quick-guides)
 
 | 用途 · Choose a download | 檔案 · Release asset |
