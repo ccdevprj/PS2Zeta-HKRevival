@@ -5,7 +5,7 @@
 **For a first match, host a private LAN room on the Mac.** Choose **One CPU ally each** to try support orders. The second person can play on another Mac or join from a compatible Android device. Leave Zeta Mesh open and let it launch PCSX2.
 
 > [!IMPORTANT]
-> [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 and Android 0.8.0 preview**  
+> [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.1-preview) · **Mac 0.9.1 and Android 0.8.1 preview**  
 > Game translations · **HK v6 · TW v6 · EN v6**  
 > Start on the same Wi-Fi. Battles may run slowly depending on your devices and network. Some mobile networks prevent direct connections.
 
@@ -13,7 +13,7 @@
 
 ## 1 · Set up the Mac
 
-1. Use an **Apple silicon Mac with macOS 12 or later**. Download `Zeta-Mesh-0.9.0-macos-arm64.zip`, compare the archive’s SHA-256 with `SHA256SUMS.txt` in the same release and extract **Zeta Mesh.app**. This walkthrough covers the Mac preview. Older Windows and Linux builds cannot join these rooms.
+1. Use an **Apple silicon Mac with macOS 12 or later**. Download `Zeta-Mesh-0.9.1-macos-arm64.zip`, compare the archive’s SHA-256 with `SHA256SUMS.txt` in the same release and extract **Zeta Mesh.app**. This walkthrough covers the Mac preview. Older Windows and Linux builds cannot join these rooms.
 2. Have your own Japanese Zeta disc backup **SLPS-25305 v1.01**, your **4 MiB PS2 BIOS** and about **5 GB free per translation**. The game and BIOS are not included.
 3. Use a separate, non-portable **PCSX2 2.8.2** installation. Connect your controller, configure the BIOS, test the game offline and close PCSX2.
 4. Open **Zeta Mesh.app**. Choose **Interface language**. In **Local setup**, click **Browse** beside **Zeta ISO**, **PS2 BIOS** and **PCSX2**. Choose the ISO, the BIOS file and the PCSX2 application in that order.
