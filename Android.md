@@ -2,7 +2,7 @@
 
 ## Zeta Mesh 對戰預覽版 · Battle preview
 
-**Mac 0.9.0 + Android 0.8.0**　·　HK v6 · TW v6 · EN v6
+**Mac 0.9.1 + Android 0.8.1**　·　HK v6 · TW v6 · EN v6
 
 | 逐步圖解 · Setup guides | 香港繁中 | 台灣繁中 | English |
 | --- | --- | --- | --- |
@@ -10,7 +10,7 @@
 | Android · ARM64 | [設定同連線](docs/android/README.md) | [設定與連線](docs/android/zh-TW.md) | [Set up and join on Android](docs/android/en.md) |
 
 > [!TIP]
-> **[下載對戰預覽版 · Download preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview)**　·　[離線教學 · Offline guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.0-preview/Zeta-Mesh-0.9.0-Android-Mac-Guides.zip)
+> **[下載對戰預覽版 · Download preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.1-preview)**　·　[離線教學 · Offline guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.1-preview/Zeta-Mesh-0.9.1-Android-Mac-Guides.zip)
 >
 > 同朋友對戰，兩邊都要用預覽版。第一次玩建議連同一個 Wi-Fi，Mac 開私人房，揀單挑或者每邊加一個電腦隊友。如要離線睇教學，解壓後開啟 `START-HERE.txt`。
 >
