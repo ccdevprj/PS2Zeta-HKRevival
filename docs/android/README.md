@@ -5,7 +5,7 @@
 **第一次玩，建議 Mac 同 Android 裝置連同一個 Wi-Fi。** Mac 開私人房，喺 Android 版嘅「加入朋友房間」貼上邀請，撳「加入」。人齊同測速過關之後，Mesh 會自己開 ARMSX2。平時玩唔使插 USB 線。
 
 > [!IMPORTANT]
-> [下載配套嘅 Zeta Mesh 預覽版](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 同 Android 0.8.0 預覽版**  
+> [下載配套嘅 Zeta Mesh 預覽版](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.1-preview) · **Mac 0.9.1 同 Android 0.8.1 預覽版**  
 > 遊戲翻譯 · **HK v6 · TW v6 · EN v6**  
 > 建議先用同一個 Wi-Fi。對戰速度視乎裝置同網絡，可能會慢。用流動網絡未必連到線。
 
@@ -13,7 +13,7 @@
 
 ## 1 · 裝好兩個程式
 
-1. 下載 `Zeta-Mesh-0.8.0-preview-android-arm64.apk`，對照同一個版本嘅 `SHA256SUMS.txt` 核對 SHA-256。可以用兼容嘅 **ARM64 Android 手機、平板或者掌機**。向開發者下載 **ARMSX2 3.1**。圖中版本（`a13-armv8.2-sdk33`）需要 Android 13 或以上同支援 ARMv8.2 嘅處理器。AetherSX2 可以留低玩單機，連線對戰要用 ARMSX2。
+1. 下載 `Zeta-Mesh-0.8.1-preview-android-arm64.apk`，對照同一個版本嘅 `SHA256SUMS.txt` 核對 SHA-256。可以用兼容嘅 **ARM64 Android 手機、平板或者掌機**。向開發者下載 **ARMSX2 3.1**。圖中版本（`a13-armv8.2-sdk33`）需要 Android 13 或以上同支援 ARMv8.2 嘅處理器。AetherSX2 可以留低玩單機，連線對戰要用 ARMSX2。
 2. 喺檔案管理員開兩個 APK。Android 如果要求權限，暫時容許呢個檔案管理員安裝，完成後再關返。之前裝過 Zeta Mesh 就揀「更新」，保留玩家 ID 同已匯入嘅遊戲。
 3. 將自己嘅日版 Zeta 光碟備份 **SLPS-25305 v1.01** 同 PS2 BIOS 分開兩個資料夾存放。複製完之後，內置儲存空間最好仲有 **5 GB**。下載包唔包遊戲同 BIOS。
 
