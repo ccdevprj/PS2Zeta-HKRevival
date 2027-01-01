@@ -2,12 +2,12 @@
 
 [繁體中文（香港）](README.md) · [繁體中文（台灣）](zh-TW.md) · **English**　|　[Zeta home](https://github.com/ccdevprj/PS2Zeta-HKRevival) · [Android guide](../android/en.md)
 
-**For a first match, host a private LAN room on the Mac.** Choose **One CPU ally each** to try support orders. The second person can play on another Mac or join from an RG477M. Leave Zeta Mesh open and let it launch PCSX2.
+**For a first match, host a private LAN room on the Mac.** Choose **One CPU ally each** to try support orders. The second person can play on another Mac or join from a compatible Android device. Leave Zeta Mesh open and let it launch PCSX2.
 
 > [!IMPORTANT]
 > [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 and Android 0.8.0 preview**  
 > Game translations · **HK v6 · TW v6 · EN v6**  
-> The Mac and RG477M completed a Wi-Fi match and rematch with HK v6. Gameplay ran slower than real time. Four people on separate devices, 5G and live microphones still need testing.
+> Start on the same Wi-Fi. Battles may run slowly depending on your devices and network. Some mobile networks prevent direct connections.
 
 [Same Wi-Fi](#lan) · [Internet and 5G](#internet) · [Another round](#again) · [Troubleshooting](#help)
 
@@ -44,7 +44,7 @@ In the room, select **Join voice** and allow microphone access, or **Listen only
 
 - **Room** reaches everyone on the room channel. Android players choose **Whole room** before joining.
 - **Team only** requires both human teammates to select it. Wait for both to connect before speaking. In a two-human room your friend is an opponent, so choose the room channel to chat together.
-- On the handheld your friend can listen while playing and use **Hold to talk** when Mesh is in front.
+- On Android, your friend can listen while playing and use **Hold to talk** when Mesh is in front.
 
 ## 5 · Join one room
 

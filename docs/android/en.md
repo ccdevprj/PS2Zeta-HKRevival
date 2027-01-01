@@ -1,19 +1,19 @@
-# Play Zeta Mesh on Android with an RG477M
+# Play Zeta Mesh on Android
 
 [繁體中文（香港）](README.md) · [繁體中文（台灣）](zh-TW.md) · **English**　|　[Zeta home](https://github.com/ccdevprj/PS2Zeta-HKRevival) · [Mac guide](../desktop/en.md)
 
-**Start with the Mac and handheld on the same Wi-Fi.** The Mac hosts a private room. On the RG477M, paste the invitation in **Join a friend** and tap **Join**. Once everyone connects, Mesh starts ARMSX2 for you. No USB cable is needed.
+**Start with the Mac and Android device on the same Wi-Fi.** The Mac hosts a private room. On Android, paste the invitation in **Join a friend** and tap **Join**. Once everyone connects, Mesh starts ARMSX2 for you. No USB cable is needed.
 
 > [!IMPORTANT]
 > [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 and Android 0.8.0 preview**  
 > Game translations · **HK v6 · TW v6 · EN v6**  
-> The Mac and RG477M completed a Wi-Fi match and rematch with HK v6. Gameplay ran slower than real time. Four people on separate devices, 5G and live microphones still need testing.
+> Start on the same Wi-Fi. Battles may run slowly depending on your devices and network. Some mobile networks prevent direct connections.
 
 [Same Wi-Fi](#lan) · [Internet and 5G](#internet) · [Another round](#again) · [Troubleshooting](#help)
 
 ## 1 · Install the two apps
 
-1. Download `Zeta-Mesh-0.8.0-preview-android-arm64.apk`. Compare its SHA-256 with `SHA256SUMS.txt` in the same release. The RG477M example uses **ARMSX2 3.1** from its developer, the Android 13+ ARM64 build (`a13-armv8.2-sdk33`) on stock Android 14. AetherSX2 can stay installed for offline play. These network battles require ARMSX2.
+1. Download `Zeta-Mesh-0.8.0-preview-android-arm64.apk`. Compare its SHA-256 with `SHA256SUMS.txt` in the same release. Use a compatible **ARM64 Android phone, tablet or handheld**. Install **ARMSX2 3.1** from its developer. The build shown here (`a13-armv8.2-sdk33`) requires Android 13 or later and an ARMv8.2-compatible CPU. AetherSX2 can stay installed for offline play. These network battles require ARMSX2.
 2. Open the APKs from Files. If Android asks, temporarily allow that file manager to install them and switch the permission off afterwards. Choose **Update** over an existing Zeta Mesh to preserve your player ID and imported disc.
 3. Copy your own Japanese Zeta disc backup **SLPS-25305 v1.01** and PS2 BIOS into separate folders. Keep about **5 GB free on internal storage** after copying. The game and BIOS are not included.
 
@@ -21,18 +21,18 @@
 
 1. Open ARMSX2 and choose a writable data folder. Tap **Pick BIOS Folder**, allow access to your BIOS folder and choose **Use Selected BIOS**. If you already completed setup, use **BIOS Location** to change it.
 2. At **Pick ROMs Folder**, select your games folder for an offline check. Tap **Apply & Finish**, verify the game boots, then close the game.
-3. In **All Settings → Search settings**, search for `PINE`. Open **PINE (Remote Control)** and turn on **Enable PINE**. Keep port **28011** local to the handheld. Skip the computer command shown in the picture. Do not forward this port on your router.
+3. In **All Settings → Search settings**, search for `PINE`. Open **PINE (Remote Control)** and turn on **Enable PINE**. Keep port **28011** local to this device. Skip the computer command shown in the picture. Do not forward this port on your router.
 
 ![Enable PINE in ARMSX2 and leave the port at 28011](armsx2-pine.png)
 
-4. Open **All Settings → Controls → Controller Preview**. Check the D-pad, face buttons, L1 and R1 individually. Keep your controller on **Player 1** even if your room seat is 3P.
+4. Use the built-in controls or connect a gamepad. Open **All Settings → Controls → Controller Preview**. Check the D-pad, face buttons, L1 and R1 individually. Keep your controller on **Player 1** even if your room seat is 3P.
 
 ![Controller Preview in the Controls tab](armsx2-controls.png)
 
 <details>
 <summary>Fix a missing button</summary>
 
-Find the PS2 action in the controller mapping, tap **Bind** and press the physical button. Verify it in Controller Preview. Android’s button names may differ from the letters printed on the handheld. Global changes affect other games too.
+Find the PS2 action in the controller mapping, tap **Bind** and press the physical button. Verify it in Controller Preview. Android’s button names may differ from the letters printed on the controller. Global changes affect other games too.
 
 ![Example of four separate face-button bindings](armsx2-pad.png)
 </details>

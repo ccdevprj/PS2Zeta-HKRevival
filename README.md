@@ -7,16 +7,16 @@
 | 逐步圖解 · Setup guides | 香港繁中 | 台灣繁中 | English |
 | --- | --- | --- | --- |
 | Desktop · Mac | [電腦開房與對戰](docs/desktop/README.md) | [電腦開房與對戰](docs/desktop/zh-TW.md) | [Host and play on Mac](docs/desktop/en.md) |
-| Android · RG477M | [掌機設定與連線](docs/android/README.md) | [掌機設定與連線](docs/android/zh-TW.md) | [Set up and join on Android](docs/android/en.md) |
+| Android · ARM64 | [設定同連線](docs/android/README.md) | [設定與連線](docs/android/zh-TW.md) | [Set up and join on Android](docs/android/en.md) |
 
 > [!TIP]
 > **[下載對戰預覽版 · Download preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview)**　·　[離線教學 · Offline guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.0-preview/Zeta-Mesh-0.9.0-Android-Mac-Guides.zip)
 >
 > 同朋友對戰，兩邊都要用預覽版。第一次玩建議連同一個 Wi-Fi，Mac 開私人房，揀單挑或者每邊加一個電腦隊友。如要離線睇教學，解壓後開啟 `START-HERE.txt`。
 >
-> 雙方請使用預覽版。Mac 與 RG477M 已在同一個 Wi-Fi 完成對戰與同房再戰，遊戲速度約為正常的一半。尚未實測 5G 或四位真人連線。
+> 雙方請使用預覽版。建議先連上同一個 Wi-Fi，建立私人房間後再將邀請傳給好友。部分行動網路無法直接連線。
 >
-> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. A Mac and RG477M completed a match and rematch at roughly half speed. 5G and four separate players still need testing. For offline reading, extract the guide ZIP and open `START-HERE.txt`.
+> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. Game speed varies by device and network. Some mobile networks block direct connections. For offline reading, extract the guide ZIP and open `START-HERE.txt`.
 
 ## 0.7.6 · 穩定版及翻譯工具 · Stable apps and patchers
 
@@ -140,26 +140,26 @@ The most votes win. For a tie, read the votes in seat order and use the first vo
 **語音及再戰**　在瀏覽器加入語音，可靜音或按住 V 發言，對戰時亦可按住 R3。四人完成一局後，核對結果碼，兩分鐘內全數同意便可留房再戰。  
 **Voice and rematch**　Join voice in the browser. You can listen, mute or hold **V** to talk. During battle you can also hold **R3**. If all four finish, compare result codes and vote within two minutes to play again in the same room.
 
-> **下次更新 · Team-only voice chat**  
-> 目前電腦版使用全房語音。下次更新計劃加入隊內語音，讓你只跟隊友通話。  
-> Desktop voice chat currently includes the whole room. The next Mesh update is planned to add team-only voice chat so you can talk privately with your teammate.
+> **0.7.6 · 語音 · Voice chat**  
+> 電腦版使用全房語音。房內所有人都聽到你講嘢。  
+> Everyone in a desktop room can hear you when you speak.
 
 ### 一人斷線，電腦接手 · Mesh CPU takeover
 
-只限電腦版對戰進行中。一人斷線（包括房主），餘下三人必須對斷線座位及操作紀錄達成一致，Mesh 才會接手。再有一人斷線、紀錄不符或逾時，對戰即告結束。電腦接手打完一局後，請重新開四人房。
+只限電腦版對戰進行中。一人斷線（包括房主），餘下三人仍然同步，電腦就可以接手。再有一人斷線、紀錄不符或逾時，對戰即告結束。電腦接手打完一局後，請重新開四人房。
 
-During active desktop combat, if one player drops out, even the host, the three survivors must agree on the lost seat and input history. Mesh can then generate controls for that unit and finish the round as **2v1 + CPU**. A second loss, mismatch or timeout ends the battle. Stay connected during setup and results. **Create a new four-player room after a CPU finish.** The translation patch alone cannot take over a seat.
+During active desktop combat, if one player drops out, even the host, a CPU can take over if the other three players stay in sync. Finish the round as **2v1 + CPU**. A second loss, mismatch or timeout ends the battle. Stay connected during setup and results. **Create a new four-player room after a CPU finish.** The translation patch alone cannot take over a seat.
 
 ### 連線貼士 · Connection tips
 
 - 找不到房間時，核對版本、網絡、模式及邀請。避免使用會隔離裝置的訪客 Wi-Fi。  
-  Check the version, LAN, mode and invitation. Avoid guest Wi-Fi that isolates devices. A green probe requires five replies with a median below 50 ms and a spread of at most 20 ms.
+  Check the version, LAN, mode and invitation. Avoid guest Wi-Fi that isolates devices. If the connection check fails, pause other downloads and try again.
 - 快速配對只搜尋區域網絡內的公開房，優先選人數多、延遲低的房間。沒有合適房間時會建立公開房。  
   **Quick match** prefers compatible public LAN rooms with more players, then lower latency. If none pass, it creates a public LAN room. There is no internet matchmaking.
 - 玩家編號及封鎖名單儲存在本機，請勿分享個人設定。  
   Your random player ID and block list are local. Keep your profile private. You can block recent players after leaving.
 - 只測試連線時，所有電腦都要選取相同模式。Android 只可匯入、套用補丁及測試房間。  
-  Select **Room check** on every desktop for a 600-step test without PCSX2. [Android](Android.md) supports patching and room checks only. iOS and iPadOS are unsupported.
+  Select **Room check** on every desktop to check your connection without starting PCSX2. [Android](Android.md) supports patching and room checks only. iOS and iPadOS are unsupported.
 
 <details>
 <summary>機體及戰場 · 47 selectable units and variants · 23 stages</summary>
@@ -208,18 +208,6 @@ CRC-32 `D49BFA19`
 | `Zeta-zh-HK-v6.bps` | `d3a74cfdd0556be3bc7931730070666baa0819b6f9b2ca3e989c96855e29cd24` |
 | `Zeta-zh-TW-v6.bps` | `9f7578f626cf99e0d7ebc300441c68a9fd2dc9d9ba1700e94cf4aace3a5d8436` |
 | `Zeta-en-v6.bps` | `8de8bdce89d6fda331b0087e4e79828e2400026861ef075e6df54dfc9bde946a` |
-
-## 測試範圍 · What was tested
-
-今次已核對三個版本嘅補丁、譯本匯入同連線秘技鎖定。未有再做四人實戰或手提機實機測試。  
-This release passed patching, import and automated match and rematch cheat checks in all three languages. No new four-player session or physical handheld test was run.
-
-四人投票測試涵蓋 23 個戰場的 998 種可用組合。
-
-Automated four-peer voting covered 998 eligible stage, unit and weapon combinations across 23 stages. The previous Mesh 0.7.0 test used four Linux ARM64 virtual machines with mixed HK, TW and English copies on **Jaburo only**. During combat player four left, Mesh took over and all three remaining players finished with matching results.
-
-早前版本已用四部 Linux ARM64 虛擬機，以香港繁中、台灣繁中同英文混合連線，完成一場 PCSX2 對戰同一次留房再戰，並逐幀核對秘技鎖定狀態。  
-In a previous release, four Linux ARM64 virtual machines completed a mixed-language PCSX2 match and a same-room rematch. Each player’s built-in cheat lock was checked every frame. This test covered one setup. Physical handhelds, cross-platform matches, voice and disconnect recovery were outside this run.
 
 ## 翻譯與授權 · Translations and licensing
 

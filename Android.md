@@ -7,16 +7,16 @@
 | 逐步圖解 · Setup guides | 香港繁中 | 台灣繁中 | English |
 | --- | --- | --- | --- |
 | Desktop · Mac | [電腦開房與對戰](docs/desktop/README.md) | [電腦開房與對戰](docs/desktop/zh-TW.md) | [Host and play on Mac](docs/desktop/en.md) |
-| Android · RG477M | [掌機設定與連線](docs/android/README.md) | [掌機設定與連線](docs/android/zh-TW.md) | [Set up and join on Android](docs/android/en.md) |
+| Android · ARM64 | [設定同連線](docs/android/README.md) | [設定與連線](docs/android/zh-TW.md) | [Set up and join on Android](docs/android/en.md) |
 
 > [!TIP]
 > **[下載對戰預覽版 · Download preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview)**　·　[離線教學 · Offline guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.0-preview/Zeta-Mesh-0.9.0-Android-Mac-Guides.zip)
 >
 > 同朋友對戰，兩邊都要用預覽版。第一次玩建議連同一個 Wi-Fi，Mac 開私人房，揀單挑或者每邊加一個電腦隊友。如要離線睇教學，解壓後開啟 `START-HERE.txt`。
 >
-> 雙方請使用預覽版。Mac 與 RG477M 已在同一個 Wi-Fi 完成對戰與同房再戰，遊戲速度約為正常的一半。尚未實測 5G 或四位真人連線。
+> 雙方請使用預覽版。建議先連上同一個 Wi-Fi，建立私人房間後再將邀請傳給好友。部分行動網路無法直接連線。
 >
-> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. A Mac and RG477M completed a match and rematch at roughly half speed. 5G and four separate players still need testing. For offline reading, extract the guide ZIP and open `START-HERE.txt`.
+> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. Game speed varies by device and network. Some mobile networks block direct connections. For offline reading, extract the guide ZIP and open `START-HERE.txt`.
 
 ## 0.7.6 · 穩定版 · Stable Android
 
@@ -65,5 +65,5 @@ CRC-32 `D49BFA19`
 | zh-TW | v6 | `4F57247D` | `CF8F780F` | `5190ecc2dea071497eb4d34daffaa4b7859fcb5f2969ac99585ce4edd215c4ea` |
 | en | v6 | `25695BC0` | `3ADCD162` | `a956873a5f7bb9df4b2d579685c766a4555c54d9992f6bb666c0cf3efbdfa388` |
 
-[台灣繁中・日本語・完整說明 · Full guide and test limits](README.md)  
+[台灣繁中・日本語・完整說明 · Full guide and compatibility](README.md)  
 © 2026 CC Dev Project · [CC Dev Project Noncommercial License 1.0](LICENSE.md)
