@@ -1,10 +1,21 @@
-# Zeta Mesh 0.7.6 · Android ARM64
+# Zeta Mesh · Android ARM64
+
+> [!TIP]
+> **[Mac 0.9.0 + Android 0.8.0 · 對戰預覽版 · Battle preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview)**　·　[圖文教學 · Illustrated guides (ZIP)](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/download/v0.9.0-preview/Zeta-Mesh-0.9.0-Android-Mac-Guides.zip)
+>
+> 同朋友對戰，兩邊都要用預覽版。第一次玩建議連同一個 Wi-Fi，Mac 開私人房，揀單挑或者每邊加一個電腦隊友。解壓教學檔後，開啟 `START-HERE.txt`。
+>
+> 雙方請使用預覽版。Mac 與 RG477M 已在同一個 Wi-Fi 完成對戰與同房再戰，遊戲速度約為正常的一半。尚未實測 5G 或四位真人連線。
+>
+> Use the preview on **both** devices. Start on the same Wi-Fi with PCSX2 2.8.2 on Apple silicon and ARMSX2 3.1 on Android ARM64. A Mac and RG477M completed a match and rematch at roughly half speed. 5G and four separate players still need testing. Extract the guide ZIP and open `START-HERE.txt` for HK, TW or English instructions.
+
+## 0.7.6 · 穩定版 · Stable Android
 
 **Android 9+**　·　`org.ccdev.zetamesh`　·　[下載 · Download](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.7.6)  
 **HK v6 · TW v6 · EN v6**
 
-Android 只支援套用補丁及四人房間連線測試。同步對戰及電腦接手功能需要四部電腦。  
-Android supports **patching and room checks only**. Synchronized matches and CPU takeover require [four desktops](README.md). iOS and iPadOS are unsupported.
+Android 0.7.6 只支援套用補丁及四人房間連線測試。同步對戰及電腦接手功能需要四部電腦。  
+Android 0.7.6 supports **patching and room checks only**. Synchronized matches and CPU takeover require [four desktops](README.md). iOS and iPadOS are unsupported.
 
 三種語言都可以直接匯入今版譯本。單機請在模擬器重新開機，喺主選單或任務地圖等候操作時按 1P **SELECT**。  
 All three editions use the same discs as desktop Mesh. To use the offline menu, boot the ISO directly in your emulator and press player 1 **SELECT** at the main menu or while the mission map is idle. Skip old save states.
