@@ -5,7 +5,7 @@
 **Start with the Mac and Android device on the same Wi-Fi.** The Mac hosts a private room. On Android, paste the invitation in **Join a friend** and tap **Join**. Once everyone connects, Mesh starts ARMSX2 for you. No USB cable is needed.
 
 > [!IMPORTANT]
-> [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 and Android 0.8.0 preview**  
+> [Get the matching Zeta Mesh preview](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.1-preview) · **Mac 0.9.1 and Android 0.8.1 preview**  
 > Game translations · **HK v6 · TW v6 · EN v6**  
 > Start on the same Wi-Fi. Battles may run slowly depending on your devices and network. Some mobile networks prevent direct connections.
 
@@ -13,7 +13,7 @@
 
 ## 1 · Install the two apps
 
-1. Download `Zeta-Mesh-0.8.0-preview-android-arm64.apk`. Compare its SHA-256 with `SHA256SUMS.txt` in the same release. Use a compatible **ARM64 Android phone, tablet or handheld**. Install **ARMSX2 3.1** from its developer. The build shown here (`a13-armv8.2-sdk33`) requires Android 13 or later and an ARMv8.2-compatible CPU. AetherSX2 can stay installed for offline play. These network battles require ARMSX2.
+1. Download `Zeta-Mesh-0.8.1-preview-android-arm64.apk`. Compare its SHA-256 with `SHA256SUMS.txt` in the same release. Use a compatible **ARM64 Android phone, tablet or handheld**. Install **ARMSX2 3.1** from its developer. The build shown here (`a13-armv8.2-sdk33`) requires Android 13 or later and an ARMv8.2-compatible CPU. AetherSX2 can stay installed for offline play. These network battles require ARMSX2.
 2. Open the APKs from Files. If Android asks, temporarily allow that file manager to install them and switch the permission off afterwards. Choose **Update** over an existing Zeta Mesh to preserve your player ID and imported disc.
 3. Copy your own Japanese Zeta disc backup **SLPS-25305 v1.01** and PS2 BIOS into separate folders. Keep about **5 GB free on internal storage** after copying. The game and BIOS are not included.
 
