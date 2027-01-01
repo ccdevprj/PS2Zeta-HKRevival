@@ -5,7 +5,7 @@
 **第一次玩，建議 Mac 喺區域網絡開私人房。** 揀「每邊一名電腦隊友」就可以試支援指示。另一位可以用 Mac 或者 兼容嘅 Android 裝置 加入。保持 Zeta Mesh 開住，等佢自動啟動 PCSX2。
 
 > [!IMPORTANT]
-> [下載配套嘅 Zeta Mesh 預覽版](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.0-preview) · **Mac 0.9.0 同 Android 0.8.0 預覽版**  
+> [下載配套嘅 Zeta Mesh 預覽版](https://github.com/ccdevprj/PS2Zeta-HKRevival/releases/tag/v0.9.1-preview) · **Mac 0.9.1 同 Android 0.8.1 預覽版**  
 > 遊戲翻譯 · **HK v6 · TW v6 · EN v6**  
 > 建議先用同一個 Wi-Fi。對戰速度視乎裝置同網絡，可能會慢。用流動網絡未必連到線。
 
@@ -13,7 +13,7 @@
 
 ## 1 · 準備好部 Mac
 
-1. 用 **Apple 晶片 Mac 同 macOS 12 或以上**。下載 `Zeta-Mesh-0.9.0-macos-arm64.zip`，對照同一個版本嘅 `SHA256SUMS.txt` 核對 SHA-256，再解壓攞出 **Zeta Mesh.app**。呢篇教學適用於 Mac 預覽版，舊版 Windows 同 Linux 程式唔可以加入呢啲房間。
+1. 用 **Apple 晶片 Mac 同 macOS 12 或以上**。下載 `Zeta-Mesh-0.9.1-macos-arm64.zip`，對照同一個版本嘅 `SHA256SUMS.txt` 核對 SHA-256，再解壓攞出 **Zeta Mesh.app**。呢篇教學適用於 Mac 預覽版，舊版 Windows 同 Linux 程式唔可以加入呢啲房間。
 2. 準備自己嘅日版 Zeta 光碟備份 **SLPS-25305 v1.01** 同 **4 MiB PS2 BIOS**。每款翻譯版預留約 **5 GB**。下載包唔包遊戲同 BIOS。
 3. 另外安裝 **PCSX2 2.8.2**，用一般安裝版，避開可攜版。駁好手掣、設定 BIOS、試一次單機，之後關閉 PCSX2。
 4. 開 **Zeta Mesh.app**，揀「介面語言」。喺「本機設定」逐行撳「選擇」，分別揀 **Zeta ISO**、**PS2 BIOS** 檔案同 **PCSX2** 程式。
